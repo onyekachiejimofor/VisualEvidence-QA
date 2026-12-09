@@ -1,0 +1,32 @@
+{
+  "tasks": 15,
+  "projects": {
+    "detection": 10,
+    "preference": 5
+  },
+  "manual_tasks": 15,
+  "completed_tasks": 15,
+  "boxes": 132,
+  "geometry_valid": 132,
+  "box_counts": {
+    "Person": 3,
+    "Rocket": 2,
+    "Box": 4,
+    "Vehicle": 1,
+    "Animal": 1,
+    "Cup": 1,
+    "Coin": 25,
+    "Brick": 95
+  },
+  "preference_counts": {
+    "A": 3,
+    "B": 2
+  },
+  "rationales": 15,
+  "distinct_asset_references": 20,
+  "dense_scene_boxes": 119,
+  "high_iou_pairs": 0,
+  "block_flags": 0,
+  "review_flags": 3,
+  "release_status": "Portfolio pilot; training release HOLD"
+}

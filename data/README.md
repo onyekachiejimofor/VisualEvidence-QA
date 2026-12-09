@@ -1,0 +1,2 @@
+# Dataset
+15 normalized manual tasks from Label Studio projects 26 (OD11–OD20) and 24 (AB01–AB05). Choices, coordinates and annotation text were checked against the original exports. Local account information, export timestamps and unrelated projects are excluded. Asset filenames are retained as identifiers; no media binaries or source answer keys are included. See README for source and rights limitations.

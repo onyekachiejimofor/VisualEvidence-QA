@@ -1,0 +1,16 @@
+task_id,workstream,priority,status,issue_codes,next_action,production_approved
+OD11,detection,2,ADJUDICATE,taxonomy_ambiguity,Agree support/accessory policy and review box.,False
+OD17,detection,2,ADJUDICATE,filename_label_conflict,Adjudicate source class against visible evidence; preserve original.,False
+OD18,detection,3,TARGETED_REVIEW,class_concentration,Independently verify count and visible boundaries; expand independent scenes.,False
+OD19,detection,3,TARGETED_REVIEW,class_concentration,Independently verify count and visible boundaries; expand independent scenes.,False
+AB01,preference,4,STANDARD_REVIEW,,Verify criterion alignment and evidence-specific rationale.,False
+AB02,preference,4,STANDARD_REVIEW,,Verify criterion alignment and evidence-specific rationale.,False
+AB03,preference,4,STANDARD_REVIEW,,Verify criterion alignment and evidence-specific rationale.,False
+AB04,preference,4,STANDARD_REVIEW,,Verify criterion alignment and evidence-specific rationale.,False
+AB05,preference,4,STANDARD_REVIEW,,Verify criterion alignment and evidence-specific rationale.,False
+OD12,detection,4,STANDARD_REVIEW,,"Verify classes, missed instances and visible boundaries.",False
+OD13,detection,4,STANDARD_REVIEW,,"Verify classes, missed instances and visible boundaries.",False
+OD14,detection,4,STANDARD_REVIEW,,"Verify classes, missed instances and visible boundaries.",False
+OD15,detection,4,STANDARD_REVIEW,,"Verify classes, missed instances and visible boundaries.",False
+OD16,detection,4,STANDARD_REVIEW,,"Verify classes, missed instances and visible boundaries.",False
+OD20,detection,4,STANDARD_REVIEW,,"Verify classes, missed instances and visible boundaries.",False

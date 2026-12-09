@@ -1,0 +1,2863 @@
+[
+  {
+    "id": "OD11",
+    "project": "detection",
+    "source_task_id": 596,
+    "source_annotation_id": 576,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image": "OD11_Astronaut_Portrait.jpg"
+    },
+    "context": {
+      "question": "Draw one tight bounding box per identifiable supported target. Use the extended I03 batch-03 label interface. Annotate visible extent; do not infer hidden object boundaries.",
+      "annotation_mode": "extended_taxonomy",
+      "edge_case": "Portrait with space-suit boundaries and helmet; some equipment may be treated as carried accessories rather than body"
+    },
+    "results": [
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 3.4379577322010864,
+          "y": 2.840041298387228,
+          "width": 67.5648266863271,
+          "height": 97.15995870161265,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Person"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 69.05823966674893,
+          "y": 0,
+          "width": 23.019555138552736,
+          "height": 56.951094887622034,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Rocket"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "textarea",
+        "from_name": "notes",
+        "to_name": "image",
+        "value": {
+          "text": [
+            "The astronaut's lower body is truncated by the image boundary, while the foreground helmet partially overlaps the person. The space shuttle has a visible dark, rounded support base. Whether this base should be included in the Rocket bounding box depends on the project's annotation guidelines."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "OD12",
+    "project": "detection",
+    "source_task_id": 597,
+    "source_annotation_id": 577,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image": "OD12_Camera_Operator.jpg"
+    },
+    "context": {
+      "question": "Draw one tight bounding box per identifiable supported target. Use the extended I03 batch-03 label interface. Annotate visible extent; do not infer hidden object boundaries.",
+      "annotation_mode": "extended_taxonomy",
+      "edge_case": "Grayscale scene with identifiable cameraman and nearby camera equipment; review occlusion"
+    },
+    "results": [
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0,
+          "y": 12.107621777356869,
+          "width": 64.72355817285593,
+          "height": 87.89237822264315,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Person"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "textarea",
+        "from_name": "notes",
+        "to_name": "image",
+        "value": {
+          "text": [
+            "The person's lower body is truncated by the image boundary. The camera and tripod partially overlap the person's visible outline. The bounding box covers the identifiable visible extent without estimating hidden body parts."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "OD13",
+    "project": "detection",
+    "source_task_id": 598,
+    "source_annotation_id": 578,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image": "OD13_Motorcycle.jpg"
+    },
+    "context": {
+      "question": "Draw one tight bounding box per identifiable supported target. Use the extended I03 batch-03 label interface. Annotate visible extent; do not infer hidden object boundaries.",
+      "annotation_mode": "extended_taxonomy",
+      "edge_case": "Motorcycle geometry, shadow and background texture; avoid including cast shadow in box"
+    },
+    "results": [
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 82.6463422119043,
+          "y": 36.82641940992292,
+          "width": 9.694229560032491,
+          "height": 18.45864814643968,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Box"
+          ]
+        },
+        "original_width": 741,
+        "original_height": 500,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 70.68195442492332,
+          "y": 5.7285617497682555,
+          "width": 9.632876586623246,
+          "height": 14.2758995068304,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Box"
+          ]
+        },
+        "original_width": 741,
+        "original_height": 500,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 79.45581909569187,
+          "y": 12.275492759524324,
+          "width": 7.42409299723205,
+          "height": 8.092706730366961,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Box"
+          ]
+        },
+        "original_width": 741,
+        "original_height": 500,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 85.65276644957156,
+          "y": 15.003361654014416,
+          "width": 6.135605453257019,
+          "height": 5.637622020550132,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Box"
+          ]
+        },
+        "original_width": 741,
+        "original_height": 500,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 12.261993517365122,
+          "y": 2.898411810126598,
+          "width": 80.48874048702254,
+          "height": 87.73266229961423,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Vehicle"
+          ]
+        },
+        "original_width": 741,
+        "original_height": 500,
+        "image_rotation": 0
+      },
+      {
+        "type": "textarea",
+        "from_name": "notes",
+        "to_name": "image",
+        "value": {
+          "text": [
+            "Four identifiable cardboard boxes and one motorcycle are visible. The motorcycle is classified as Vehicle, with one bounding box covering its visible components. Background shelving and unrelated objects are excluded."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "OD14",
+    "project": "detection",
+    "source_task_id": 599,
+    "source_annotation_id": 579,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image": "OD14_Cat.jpg"
+    },
+    "context": {
+      "question": "Draw one tight bounding box per identifiable supported target. Use the extended I03 batch-03 label interface. Annotate visible extent; do not infer hidden object boundaries.",
+      "annotation_mode": "extended_taxonomy",
+      "edge_case": "Fur boundary complexity, tail/leg visibility, background-to-subject contrast"
+    },
+    "results": [
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 2.2825873737857574,
+          "y": 5.986495676142808e-16,
+          "width": 86.52270848679204,
+          "height": 99.58845543792283,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Animal"
+          ]
+        },
+        "original_width": 451,
+        "original_height": 300,
+        "image_rotation": 0
+      },
+      {
+        "type": "textarea",
+        "from_name": "notes",
+        "to_name": "image",
+        "value": {
+          "text": [
+            "The cat is shown in close-up, with parts of its head and body truncated by the image boundaries. The bounding box covers the main identifiable visible extent without estimating portions outside the frame."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "OD15",
+    "project": "detection",
+    "source_task_id": 600,
+    "source_annotation_id": 580,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image": "OD15_Coffee_Set.jpg"
+    },
+    "context": {
+      "question": "Draw one tight bounding box per identifiable supported target. Use the extended I03 batch-03 label interface. Annotate visible extent; do not infer hidden object boundaries.",
+      "annotation_mode": "extended_taxonomy",
+      "edge_case": "Cup handle, liquid surface and saucer distinction; treat cup as a single target"
+    },
+    "results": [
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 28.586961638987084,
+          "y": 4.456516508694848,
+          "width": 39.67389939748376,
+          "height": 73.04348396679947,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Cup"
+          ]
+        },
+        "original_width": 600,
+        "original_height": 400,
+        "image_rotation": 0
+      },
+      {
+        "type": "textarea",
+        "from_name": "notes",
+        "to_name": "image",
+        "value": {
+          "text": [
+            "One espresso cup is annotated, including its visible rim, body, and handle. The teaspoon partially overlaps the rectangular bounding region but is a separate object. The saucer and teaspoon are excluded because they do not match the supported target labels."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "OD16",
+    "project": "detection",
+    "source_task_id": 601,
+    "source_annotation_id": 581,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image": "OD16_Rocket_Launch.jpg"
+    },
+    "context": {
+      "question": "Draw one tight bounding box per identifiable supported target. Use the extended I03 batch-03 label interface. Annotate visible extent; do not infer hidden object boundaries.",
+      "annotation_mode": "extended_taxonomy",
+      "edge_case": "Tall structure and rocket silhouette; check partially obscured parts and background scaffolding"
+    },
+    "results": [
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 47.98458396302103,
+          "y": 29.560890480878292,
+          "width": 4.060962211179774,
+          "height": 65.99594042876765,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Rocket"
+          ]
+        },
+        "original_width": 640,
+        "original_height": 427,
+        "image_rotation": 0
+      },
+      {
+        "type": "textarea",
+        "from_name": "notes",
+        "to_name": "image",
+        "value": {
+          "text": [
+            "One rocket is visible under low-light conditions. The bounding box covers the identifiable rocket body while excluding the surrounding launch towers, metallic support framework, and concrete platform."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "OD17",
+    "project": "detection",
+    "source_task_id": 602,
+    "source_annotation_id": 582,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image": "OD17_Wall_Clock.jpg"
+    },
+    "context": {
+      "question": "Draw one tight bounding box per identifiable supported target. Use the extended I03 batch-03 label interface. Annotate visible extent; do not infer hidden object boundaries.",
+      "annotation_mode": "extended_taxonomy",
+      "edge_case": "Circular object fitted using a minimal enclosing rectangle"
+    },
+    "results": [
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 34.86547349095748,
+          "y": 31.390137657974705,
+          "width": 36.99550777824869,
+          "height": 40.05978447478301,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 400,
+        "original_height": 300,
+        "image_rotation": 0
+      },
+      {
+        "type": "textarea",
+        "from_name": "notes",
+        "to_name": "image",
+        "value": {
+          "text": [
+            "The object is classified as a coin based on its visible circular shape, metallic appearance, and identifiable rim. Significant motion blur obscures surface details and reduces classification confidence. The bounding box covers the observable blurred extent without estimating sharper boundaries."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "OD18",
+    "project": "detection",
+    "source_task_id": 603,
+    "source_annotation_id": 583,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image": "OD18_Coins.jpg"
+    },
+    "context": {
+      "question": "Draw one tight bounding box per identifiable supported target. Use the extended I03 batch-03 label interface. Annotate visible extent; do not infer hidden object boundaries.",
+      "annotation_mode": "extended_taxonomy",
+      "edge_case": "Multiple small overlapping targets; box each distinct visible coin only"
+    },
+    "results": [
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 5.824091991657775,
+          "y": 11.169740858986524,
+          "width": 11.806997067122209,
+          "height": 13.643413102149504,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 20.945933659534447,
+          "y": 12.417348343449373,
+          "width": 10.54579840324583,
+          "height": 12.416316354112688,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 34.32244955156949,
+          "y": 9.004761651550563,
+          "width": 12.502335575485787,
+          "height": 15.658915478494292,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 49.891395739910294,
+          "y": 9.33986709981264,
+          "width": 12.664992589565086,
+          "height": 15.138181413061307,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 66.2412574104348,
+          "y": 10.82976572395211,
+          "width": 11.131687283137582,
+          "height": 13.16370050956861,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 79.3333257960849,
+          "y": 4.8555621670772116,
+          "width": 15.731603202420095,
+          "height": 19.081241543937747,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 6.365270419503136,
+          "y": 33.99867454308518,
+          "width": 11.135531213410232,
+          "height": 14.13773475504741,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 21.848639634023776,
+          "y": 35.189619505042266,
+          "width": 10.147248265100718,
+          "height": 12.962430842743998,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 34.74952534765463,
+          "y": 35.885210824764805,
+          "width": 10.513428815033116,
+          "height": 12.287350259447505,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 48.24014387144995,
+          "y": 34.35429072777324,
+          "width": 10.794032391145295,
+          "height": 13.612131002842109,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 63.69114349775784,
+          "y": 30.92119329944841,
+          "width": 13.580039427888108,
+          "height": 16.98856590866121,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 82.54640862891307,
+          "y": 34.48812650921075,
+          "width": 10.411667047106597,
+          "height": 13.401121962472873,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 6.576481815901501,
+          "y": 58.213921179856456,
+          "width": 9.907511210762328,
+          "height": 13.725456047853605,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 20.82798709750156,
+          "y": 57.5280692336786,
+          "width": 11.578791803601725,
+          "height": 14.39079725760542,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 35.11570589758695,
+          "y": 58.85284997707323,
+          "width": 10.338430937120098,
+          "height": 13.014223678477425,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 49.08195459978648,
+          "y": 55.868183042021926,
+          "width": 12.58791254930598,
+          "height": 15.994020926756352,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 65.13502790009252,
+          "y": 56.517883202120075,
+          "width": 12.355863355512861,
+          "height": 15.421494025590007,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 81.85491405082212,
+          "y": 51.291063800701075,
+          "width": 17.220198056801195,
+          "height": 20.92675635276532,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 4.685492893102683,
+          "y": 76.51162678225859,
+          "width": 14.791874636429652,
+          "height": 18.936634399618907,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 23.955492956509353,
+          "y": 80.41853512705526,
+          "width": 11.53408135155529,
+          "height": 14.669240183361747,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 37.389060164424535,
+          "y": 77.72795216741405,
+          "width": 15.113344734315625,
+          "height": 17.35982314300301,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 57.086136023916175,
+          "y": 78.91889712937112,
+          "width": 13.2100149476831,
+          "height": 16.395528271068855,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 71.76856103187407,
+          "y": 78.77428998505228,
+          "width": 13.360331097928718,
+          "height": 16.705253296132536,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 87.26427111022834,
+          "y": 81.29488537717644,
+          "width": 12.07525977940072,
+          "height": 14.54027408869656,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Coin"
+          ]
+        },
+        "original_width": 384,
+        "original_height": 303,
+        "image_rotation": 0
+      },
+      {
+        "type": "textarea",
+        "from_name": "notes",
+        "to_name": "image",
+        "value": {
+          "text": [
+            "Twenty-four coins are individually annotated. Some have worn surfaces and indistinct markings, but their shapes and boundaries remain identifiable. Each bounding box covers the visible coin extent without including unnecessary background."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "OD19",
+    "project": "detection",
+    "source_task_id": 604,
+    "source_annotation_id": 585,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image": "OD19_Brick_Wall.jpg"
+    },
+    "context": {
+      "question": "Draw one tight bounding box per identifiable supported target. Use the extended I03 batch-03 label interface. Annotate visible extent; do not infer hidden object boundaries.",
+      "annotation_mode": "extended_taxonomy",
+      "edge_case": "Repeated similar adjacent objects; clarify boundaries and partial objects"
+    },
+    "results": [
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0.9177734937051171,
+          "y": 0,
+          "width": 7.65871955014617,
+          "height": 8.141646205390114,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 28.89279639287219,
+          "y": 36.95827665802025,
+          "width": 8.473859012750506,
+          "height": 28.178133584567945,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 5.843187166572317,
+          "y": 0,
+          "width": 8.378909899235767,
+          "height": 12.347867219926355,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 11.465876704217349,
+          "y": 0,
+          "width": 8.599407528163024,
+          "height": 17.30906387078967,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 18.521800829889557,
+          "y": 0,
+          "width": 7.607168197990373,
+          "height": 1.5434834024907786,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 17.970556757571448,
+          "y": 0.7717417012453966,
+          "width": 8.158412270308538,
+          "height": 11.906871962071866,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 24.25473918199822,
+          "y": 0,
+          "width": 7.607168197990391,
+          "height": 8.378909899235762,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 30.97991686427961,
+          "y": 0,
+          "width": 6.725177682281277,
+          "height": 3.6382108772997337,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 36.16161114407013,
+          "y": 0,
+          "width": 7.496919383526719,
+          "height": 16.647570984007853,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 42.22529593956969,
+          "y": 0,
+          "width": 7.166172940135855,
+          "height": 3.858708506226991,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 48.1787319206056,
+          "y": 0,
+          "width": 7.49691938352669,
+          "height": 8.599407528162995,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 42.33554475403322,
+          "y": 3.0869668049815946,
+          "width": 7.607168197990339,
+          "height": 9.150651600481167,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 54.35266553056878,
+          "y": 0,
+          "width": 7.9379146413812816,
+          "height": 13.009360106708145,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 59.975355068213844,
+          "y": 0,
+          "width": 7.386670569063031,
+          "height": 8.599407528163002,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 65.59804460585886,
+          "y": 0,
+          "width": 7.055924125672114,
+          "height": 4.079206135154253,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 71.2207341435039,
+          "y": 0,
+          "width": 8.048163455844676,
+          "height": 9.591646858335668,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 76.62292605222176,
+          "y": 0,
+          "width": 7.496919383526788,
+          "height": 5.181694279790534,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 82.68661084772127,
+          "y": 0,
+          "width": 9.591646858335737,
+          "height": 17.529561499716884,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 88.088802756439,
+          "y": 0,
+          "width": 7.386670569063221,
+          "height": 5.0714454653269,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 93.49099466515719,
+          "y": 1.681822101519686e-15,
+          "width": 6.288507705915188,
+          "height": 17.86030794310775,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 88.86486973917388,
+          "y": 3.669080545349589,
+          "width": 10.473637374044491,
+          "height": 18.63204964435322,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 97.35402845287247,
+          "y": 16.31682454061702,
+          "width": 2.6459715471271625,
+          "height": 12.678613663317387,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 92.28258298754608,
+          "y": 20.83702593362577,
+          "width": 7.496919383526633,
+          "height": 21.41031943238402,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 77.39466775346713,
+          "y": 3.748459691763363,
+          "width": 9.591646858335594,
+          "height": 19.073044902207716,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 85.22233358038476,
+          "y": 15.875829282762489,
+          "width": 9.04040278601776,
+          "height": 11.135130260826479,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 72.3232222881402,
+          "y": 8.378909899235754,
+          "width": 8.268661084772184,
+          "height": 10.14289093065383,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 66.03903986371336,
+          "y": 2.756220361590707,
+          "width": 8.819905157090213,
+          "height": 18.521800829889575,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 60.63684795499557,
+          "y": 7.386670569063101,
+          "width": 8.489158713699407,
+          "height": 18.85254727328046,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 55.23465604627768,
+          "y": 11.576125518680962,
+          "width": 8.158412270308512,
+          "height": 19.734537788989474,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 48.399229549533004,
+          "y": 7.166172940135848,
+          "width": 8.489158713699425,
+          "height": 19.29354253113494,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 42.225295939569676,
+          "y": 10.914632631899233,
+          "width": 8.048163455844858,
+          "height": 20.175533046844027,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 35.83086470067922,
+          "y": 15.545082839371599,
+          "width": 7.827665826917624,
+          "height": 10.694135002971949,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 29.767179905179624,
+          "y": 2.5357227326634493,
+          "width": 8.048163455844897,
+          "height": 18.191054386498674,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 23.152251037361957,
+          "y": 7.1661729401358425,
+          "width": 8.489158713699426,
+          "height": 19.183293716671336,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 16.206575726153382,
+          "y": 11.245379075290098,
+          "width": 9.150651600481174,
+          "height": 19.514040160062272,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 9.040402786017527,
+          "y": 15.545082839371588,
+          "width": 9.81214448726294,
+          "height": 21.057523562553065,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0,
+          "y": 0,
+          "width": 2.866469176054335,
+          "height": 4.409952578545132,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0,
+          "y": 4.740699021936039,
+          "width": 1.9844786603453106,
+          "height": 11.245379075290064,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0,
+          "y": 6.835426496744948,
+          "width": 7.496919383526726,
+          "height": 19.624288974525882,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 3.1972156194452297,
+          "y": 11.02488144636286,
+          "width": 9.701895672799315,
+          "height": 19.95503541791671,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0.11480455059848924,
+          "y": 24.713046237165187,
+          "width": 4.928395350692294,
+          "height": 21.893956716913422,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0.27334416809163853,
+          "y": 29.273338108160722,
+          "width": 10.569307832876747,
+          "height": 22.77868067430329,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0,
+          "y": 45.21841458017312,
+          "width": 2.0956386220359104,
+          "height": 12.300487564123749,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 22.049762892725656,
+          "y": 24.99094614139171,
+          "width": 8.838128101629703,
+          "height": 11.207110891757297,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 28.88336709501648,
+          "y": 19.250718611467278,
+          "width": 8.564783933538154,
+          "height": 21.13861566575352,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 35.53474185191322,
+          "y": 24.71760197330007,
+          "width": 8.3825544881436,
+          "height": 22.049762892725663,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 48.65526192031185,
+          "y": 24.899831418694482,
+          "width": 8.65589865623534,
+          "height": 11.936028673334958,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 67.69823896402953,
+          "y": 19.88852167034772,
+          "width": 8.109210320052046,
+          "height": 10.75153727827117,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 73.21227152701921,
+          "y": 16.947338421681703,
+          "width": 9.931504773996053,
+          "height": 20.500812606872966,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 79.86364628391577,
+          "y": 21.047500943056306,
+          "width": 10.660422555573895,
+          "height": 21.503074556542327,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 86.69725048620671,
+          "y": 25.32989290982529,
+          "width": 11.571569782546069,
+          "height": 22.50533650621172,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 6.195801143410511,
+          "y": 34.761858548794855,
+          "width": 10.751537278271165,
+          "height": 23.8720573466699,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 14.031667295370829,
+          "y": 29.20386046426482,
+          "width": 10.02261949669341,
+          "height": 22.778680674303274,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 20.500812606872955,
+          "y": 34.67074382609733,
+          "width": 9.749275328601817,
+          "height": 23.59871317857837,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 42.18611660880984,
+          "y": 29.29497518696203,
+          "width": 8.655898656235287,
+          "height": 22.86979539700053,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 61.86689671140785,
+          "y": 24.648124329404315,
+          "width": 9.567045883207314,
+          "height": 22.414221783514442,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 68.42487887753954,
+          "y": 29.15306667420015,
+          "width": 9.840390051298794,
+          "height": 22.505336506211282,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 75.53182724792241,
+          "y": 35.80444143109693,
+          "width": 10.660422555573886,
+          "height": 23.68982790127531,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 82.68820268752926,
+          "y": 40.63352173404922,
+          "width": 11.662684505243243,
+          "height": 25.147663464430703,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 55.809359491851396,
+          "y": 29.790869733080903,
+          "width": 9.567045883207346,
+          "height": 22.6875659516061,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 48.793525844165956,
+          "y": 34.98440892682207,
+          "width": 9.74927532860167,
+          "height": 23.507598455881062,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 95.77559012949276,
+          "y": 40.40126202273754,
+          "width": 4.224409870507122,
+          "height": 23.275670070833563,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 89.97738050330639,
+          "y": 45.868145384570326,
+          "width": 9.93978793060499,
+          "height": 26.390136829365314,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 34.789257757117845,
+          "y": 45.03982972368655,
+          "width": 9.028640703632925,
+          "height": 25.594953921308168,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 42.07843557289495,
+          "y": 50.50671308551936,
+          "width": 9.277135401898061,
+          "height": 26.561515465993384,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 63.20048492543072,
+          "y": 45.039829723686594,
+          "width": 10.353945761046912,
+          "height": 26.122590997290978,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 70.48966274120785,
+          "y": 50.092555255077485,
+          "width": 10.933766723665503,
+          "height": 26.671764280457076,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 78.02733525524992,
+          "y": 57.795890901296346,
+          "width": 12.341903347167953,
+          "height": 27.997069337871057,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 86.0014653310643,
+          "y": 64.17392149010139,
+          "width": 10.685272025400582,
+          "height": 14.578355631554093,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 94.2846219399021,
+          "y": 70.09780464209624,
+          "width": 5.384051795744408,
+          "height": 29.65370065963844,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 87.7724042140339,
+          "y": 76.9479751576052,
+          "width": 12.227595785966061,
+          "height": 22.95179864742828,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 81.15747534621633,
+          "y": 83.86358261032373,
+          "width": 11.125107641329802,
+          "height": 15.935964999742458,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 72.6382487740269,
+          "y": 74.44232028343187,
+          "width": 11.626238616164608,
+          "height": 25.35722732663426,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 66.72490327097763,
+          "y": 97.49434512582665,
+          "width": 9.421262326891867,
+          "height": 2.3052024842397905,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 64.72037937163897,
+          "y": 69.23055814515135,
+          "width": 11.325560031263729,
+          "height": 29.86740610014661,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 58.231419275789165,
+          "y": 89.17557094357119,
+          "width": 10.223071886627332,
+          "height": 10.623976666495198,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 57.32938352108676,
+          "y": 74.86327030229293,
+          "width": 10.914632631899192,
+          "height": 16.537322169544407,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 56.778139448768584,
+          "y": 50.82902874922176,
+          "width": 10.142890930653897,
+          "height": 26.56996428573452,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 49.17097125077829,
+          "y": 56.78246473025773,
+          "width": 10.253139745117391,
+          "height": 27.34170598698003,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 49.7222153230964,
+          "y": 82.36018968581952,
+          "width": 9.922393301726535,
+          "height": 17.30906387078966,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 42.004798310642414,
+          "y": 74.75302148782926,
+          "width": 10.142890930653863,
+          "height": 25.13672969770722,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 34.177132483724755,
+          "y": 68.79958550679326,
+          "width": 9.701895672799294,
+          "height": 30.51687175941911,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 33.88387063725147,
+          "y": 96.93177549347722,
+          "width": 10.005079912574267,
+          "height": 2.8014223755208003,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 25.746405641691133,
+          "y": 88.39410730141388,
+          "width": 10.138480978075275,
+          "height": 11.33909056758418,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 25.87980670719209,
+          "y": 61.447092070213806,
+          "width": 10.40528310907725,
+          "height": 30.015239737722784,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0,
+          "y": 50.10800150262962,
+          "width": 8.270866061061401,
+          "height": 13.873710812102969,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 12.806502288095068,
+          "y": 50.2414025681306,
+          "width": 9.871678847073282,
+          "height": 13.340106550098971,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0,
+          "y": 62.11409739771874,
+          "width": 6.670053275049513,
+          "height": 14.940919336110866,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0,
+          "y": 74.7871986203129,
+          "width": 5.202641554538621,
+          "height": 25.21280137968708,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 2.6680213100198062,
+          "y": 56.7780547776791,
+          "width": 11.872694829588145,
+          "height": 28.281025886209775,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 0.8004063930059417,
+          "y": 82.52446041937034,
+          "width": 11.339090567584172,
+          "height": 17.475539580629633,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 18.67614917013864,
+          "y": 56.24445051567517,
+          "width": 10.672085240079236,
+          "height": 28.147624820708977,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 9.7382777815723,
+          "y": 62.114097397718794,
+          "width": 11.872694829588127,
+          "height": 28.28102588620987,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 9.07127245406735,
+          "y": 87.99390410491087,
+          "width": 10.8054863055802,
+          "height": 12.00609589508908,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 17.47553958062972,
+          "y": 81.99085615736634,
+          "width": 10.938887371081197,
+          "height": 18.009143842633673,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Brick"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 512,
+        "image_rotation": 0
+      },
+      {
+        "type": "textarea",
+        "from_name": "notes",
+        "to_name": "image",
+        "value": {
+          "text": [
+            "Several bricks are partially truncated at the image boundaries. Perspective distortion causes overlapping bounding boxes. Each identifiable brick is annotated according to its visible extent without inferring hidden boundaries."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "OD20",
+    "project": "detection",
+    "source_task_id": 605,
+    "source_annotation_id": 586,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image": "OD20_Grace_Hopper_Portrait.jpg"
+    },
+    "context": {
+      "question": "Draw one tight bounding box per identifiable supported target. Use the extended I03 batch-03 label interface. Annotate visible extent; do not infer hidden object boundaries.",
+      "annotation_mode": "extended_taxonomy",
+      "edge_case": "Portrait of a person; exclude background and accessory items from person boundary"
+    },
+    "results": [
+      {
+        "type": "rectanglelabels",
+        "from_name": "boxes",
+        "to_name": "image",
+        "value": {
+          "x": 2.404967350746267,
+          "y": 3.7313432835820803,
+          "width": 97.59503264925362,
+          "height": 96.08208955223866,
+          "rotation": 0,
+          "rectanglelabels": [
+            "Person"
+          ]
+        },
+        "original_width": 512,
+        "original_height": 600,
+        "image_rotation": 0
+      },
+      {
+        "type": "textarea",
+        "from_name": "notes",
+        "to_name": "image",
+        "value": {
+          "text": [
+            "Person is partially truncated at the bottom image boundary. Bounding box covers the visible extent only."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "AB01",
+    "project": "preference",
+    "source_task_id": 591,
+    "source_annotation_id": 571,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image_a": "AB01_A.jpg",
+      "image_b": "AB01_B.jpg"
+    },
+    "context": {
+      "prompt": "Evaluate two photographic renditions of city crosswalk. Which provides the more useful visual evidence for the stated criterion?",
+      "criteria": "Prefer the image that gives more useful sharp detail for describing and inspecting the scene."
+    },
+    "results": [
+      {
+        "type": "choices",
+        "from_name": "preference",
+        "to_name": "image_a",
+        "value": {
+          "choices": [
+            "A"
+          ]
+        }
+      },
+      {
+        "type": "textarea",
+        "from_name": "reason",
+        "to_name": "image_a",
+        "value": {
+          "text": [
+            "Image A is preferred because it provides better usable sharpness for accurate scene inspection and description. The pedestrians, bus, cyclist, and road markings are more clearly identifiable in Image A, whereas Image B has substantial blur that obscures these details. As a result, Image A provides more reliable visual evidence for identifying objects and describing the scene accurately."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "AB02",
+    "project": "preference",
+    "source_task_id": 592,
+    "source_annotation_id": 572,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image_a": "AB02_A.jpg",
+      "image_b": "AB02_B.jpg"
+    },
+    "context": {
+      "prompt": "Evaluate two photographic renditions of warehouse forklift. Which provides the more useful visual evidence for the stated criterion?",
+      "criteria": "Prefer the image with better usable visibility in shadows and low-light regions."
+    },
+    "results": [
+      {
+        "type": "choices",
+        "from_name": "preference",
+        "to_name": "image_a",
+        "value": {
+          "choices": [
+            "B"
+          ]
+        }
+      },
+      {
+        "type": "textarea",
+        "from_name": "reason",
+        "to_name": "image_a",
+        "value": {
+          "text": [
+            "Image B is preferred because it provides better visibility and usable detail in shadowed areas. The forklift, warehouse workers, stacked boxes, and pallet jack are more clearly identifiable, while Image A's dark exposure obscures several of these details. This makes Image B more useful for accurate object identification and scene inspection."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "AB03",
+    "project": "preference",
+    "source_task_id": 593,
+    "source_annotation_id": 573,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image_a": "AB03_A.jpg",
+      "image_b": "AB03_B.jpg"
+    },
+    "context": {
+      "prompt": "Evaluate two photographic renditions of commercial kitchen. Which provides the more useful visual evidence for the stated criterion?",
+      "criteria": "Prefer the image that best preserves complete context of the requested subject."
+    },
+    "results": [
+      {
+        "type": "choices",
+        "from_name": "preference",
+        "to_name": "image_a",
+        "value": {
+          "choices": [
+            "A"
+          ]
+        }
+      },
+      {
+        "type": "textarea",
+        "from_name": "reason",
+        "to_name": "image_a",
+        "value": {
+          "text": [
+            "Image A is preferred because it better preserves the complete visual context of the commercial kitchen. Its wider framing captures more of the cooking stations, preparation surfaces, kitchen staff, and surrounding workspace, while Image B crops out some peripheral details. This makes Image A more useful for understanding the overall kitchen environment and activities."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "AB04",
+    "project": "preference",
+    "source_task_id": 594,
+    "source_annotation_id": 574,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image_a": "AB04_A.jpg",
+      "image_b": "AB04_B.jpg"
+    },
+    "context": {
+      "prompt": "Evaluate two photographic renditions of airport concourse. Which provides the more useful visual evidence for the stated criterion?",
+      "criteria": "Prefer the more reliable rendition for inspecting small details and objects."
+    },
+    "results": [
+      {
+        "type": "choices",
+        "from_name": "preference",
+        "to_name": "image_a",
+        "value": {
+          "choices": [
+            "B"
+          ]
+        }
+      },
+      {
+        "type": "textarea",
+        "from_name": "reason",
+        "to_name": "image_a",
+        "value": {
+          "text": [
+            "Image B is preferred because it preserves finer visual details needed for reliable scene inspection. Facial features, clothing, luggage, and airport signage are more clearly defined, while Image A contains noticeable pixelation and compression artifacts that obscure these details. As a result, Image B provides more reliable visual evidence for identifying and inspecting objects in the airport scene."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "AB05",
+    "project": "preference",
+    "source_task_id": 595,
+    "source_annotation_id": 575,
+    "split": "UNSPECIFIED",
+    "manual": true,
+    "ground_truth": false,
+    "assets": {
+      "image_a": "AB05_A.jpg",
+      "image_b": "AB05_B.jpg"
+    },
+    "context": {
+      "prompt": "Evaluate two photographic renditions of transit station. Which provides the more useful visual evidence for the stated criterion?",
+      "criteria": "Prefer the image that retains important features without washed-out highlights."
+    },
+    "results": [
+      {
+        "type": "choices",
+        "from_name": "preference",
+        "to_name": "image_a",
+        "value": {
+          "choices": [
+            "A"
+          ]
+        }
+      },
+      {
+        "type": "textarea",
+        "from_name": "reason",
+        "to_name": "image_a",
+        "value": {
+          "text": [
+            "Image A is preferred because it maintains better tonal balance and preserves important visual details across highlights, midtones, and shadows. In contrast, Image B is overexposed, with washed-out highlights on the station floor and foreground pedestrian's clothing. This loss of detail reduces its usefulness for accurate scene inspection, making Image A the more reliable choice."
+          ]
+        }
+      }
+    ]
+  }
+]

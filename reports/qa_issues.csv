@@ -1,0 +1,6 @@
+severity,code,task_ids,detail
+REVIEW,taxonomy_ambiguity,OD11,Support base inclusion is unresolved.
+REVIEW,filename_label_conflict,OD17,Original Coin label differs from source filename; review before release.
+REVIEW,class_concentration,OD18;OD19,119/132 boxes from two dense scenes.
+HOLD,reference_coordinates_missing,,No independent exhaustive instance labels or reference coordinates; not training-release certified.
+HOLD,media_rights_pending,,Source assets and image-bearing screenshots require rights clearance before public redistribution.

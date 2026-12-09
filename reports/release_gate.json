@@ -1,0 +1,13 @@
+{
+  "decision": "HOLD",
+  "reason": "Independent semantic review, representative coverage and source rights clearance pending.",
+  "structural_block_flags": 0,
+  "task_routes": {
+    "BLOCKED_STRUCTURE": 0,
+    "ADJUDICATE": 2,
+    "TARGETED_REVIEW": 2,
+    "STANDARD_REVIEW": 11
+  },
+  "production_approved_tasks": 0,
+  "total_tasks": 15
+}
