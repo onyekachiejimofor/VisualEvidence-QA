@@ -1,5 +1,7 @@
 # VisualEvidence QA
 
+[![Annotation QA](https://github.com/onyekachiejimofor/VisualEvidence-QA/actions/workflows/qa.yml/badge.svg?branch=main)](https://github.com/onyekachiejimofor/VisualEvidence-QA/actions/workflows/qa.yml)
+
 **Computer vision data quality · Human-in-the-loop evaluation · Inspection readiness**
 
 A reproducible visual-data QA pilot that helps inspection and inventory teams decide which annotations and image renditions are ready for further review, and which need rework before training or operational use.
